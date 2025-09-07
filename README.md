@@ -37,3 +37,5 @@
 - Deadlines & reminders: add `dueDate` to tasks and show warnings. Add email/notifications with a cron job.
 - Better search & tags: improve `autoTag` in backend and add filter UI on Resources tab.
 - Security: move JWT to httpOnly cookies and enable CORS credentials in production.
+
+## Made by- Lavish
